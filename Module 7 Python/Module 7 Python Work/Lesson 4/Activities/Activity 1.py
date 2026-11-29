@@ -7,13 +7,13 @@ field5 = 110
 total = field1 + field2 + field3 + field4 + field5
 average = total / 5
 
-print("Total Harvest:", total, "kg")
+print("Total harvest:", total, "kg")
 print("Average per field:", average, "kg")
 
 price_per_kg = 15
 earnings = total * price_per_kg
 
-print("Total Earnings: Rs.", earnings)
+print("Total earnings: Rs.", earnings)
 
 bags = total // 25
 leftover = total % 25
