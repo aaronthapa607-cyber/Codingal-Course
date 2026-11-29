@@ -15,5 +15,6 @@ print(badge_code)
 print("===== CLUB BADGE =====")
 print("Member: " + member_name)
 print("Club: " + club_name)
+print("Code: " + badge_code)
 print("Points: " + str(points) + " | Active: " + str(is_active))
 
