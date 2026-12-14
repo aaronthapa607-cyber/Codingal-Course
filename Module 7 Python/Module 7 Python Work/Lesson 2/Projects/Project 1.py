@@ -5,7 +5,7 @@ goal_name = input("Enter one skill you want to get better at: ")
 target_month = input("Enter the month you want to reach it by: ")
 daily_minutes = 30
 
-print("\nMY PERSONAL GOAL PLAN\n")
+print("\n=== MY PERSONAL GOAL PLAN ===\n")
 
 print("Name:", person_name,"\n")
 print("Goal:", goal_name,"\n")

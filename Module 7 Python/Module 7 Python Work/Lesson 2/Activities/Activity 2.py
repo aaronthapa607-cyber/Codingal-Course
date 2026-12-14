@@ -9,4 +9,3 @@ print(codingal)
 name = input("Enter your name: ")
 
 print("\nHello", name,"\n Welcome to codingal")
-

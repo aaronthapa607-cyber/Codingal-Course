@@ -4,6 +4,3 @@ print("Hello Python \n")
 print("hello", 5)
 print("welcome to", end = "*")
 print("hello", 5)
-
-
-

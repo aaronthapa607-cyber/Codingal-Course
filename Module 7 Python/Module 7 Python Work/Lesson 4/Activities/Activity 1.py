@@ -34,6 +34,3 @@ print("After seed reserve:", total, "kg")
 
 bags = total // 25
 print("Final bags packed:", bags)
-
-
-

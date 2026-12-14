@@ -9,23 +9,23 @@ else:
     print("It is warm today.")
     print("Wear a", outfit + ".")
 
-is_raining = input("Is it raining today? (yes/no): ")
+is_raining = input("Is it raining today? (Yes / No): ")
 
-if is_raining == "yes":
+if is_raining == "Yes":
     print("Bring an umbrella!")
 
 wind_speed = int(input("Enter the wind speed in km/h: "))
 
-needs_windbreaker = "no"
+needs_windbreaker = "No"
 
 if wind_speed > 30:
-    needs_windbreaker = "yes"
+    needs_windbreaker = "Yes"
     print("It is windy today.")
     print("Wear a windbreaker over your", outfit + ".")
 
-has_puddles = input("Are there puddles on the ground? (yes/no): ")
+has_puddles = input("Are there puddles on the ground? (Yes / No): ")
 
-if has_puddles == "yes":
+if has_puddles == "Yes":
     shoes = "boots"
     print("The ground is wet.")
     print("Wear", shoes + ".")
@@ -37,10 +37,12 @@ else:
 print("")
 print("Weather check is complete!")
 
-print("===== WEATHER OUTFIT PICKER =====")
+print()
+
+print("=== WEATHER OUTFIT PICKER ===")
 print("Temperature:", temperature)
 print("Outfit chosen:", outfit)
 print("Raining:", is_raining)
 print("Windbreaker needed:", needs_windbreaker)
 print("Shoes chosen:", shoes)
-print("=================================")
+print("=" * 29)

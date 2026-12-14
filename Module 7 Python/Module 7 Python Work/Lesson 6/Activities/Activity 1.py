@@ -6,10 +6,9 @@ weather = input("What is the weather? (Sunny / Rainy / Cloudy): ").strip().capit
 homework = input("Is your homework done? (Yes / No): ").strip().capitalize()
 
 print()
-print("-" * 57)
-
+print("=" * 68)
 print(f"=== Your Plan for {day} ===")
-print("-" * 57)
+print("=" * 68)
 
 if day in ("Saturday", "Sunday"):
     print("Day type: Weekend - enjoy your free time!")
@@ -21,6 +20,7 @@ elif day in ("Tuesday", "Wednesday", "Thursday"):
     print("Day type: Regular school day. Stay focused!")
 else:
     print("Day type: Day not recognised. Please check your spelling.")
+print()
 
 if weather == "Sunny" and homework == "Yes": 
     print("After school: Head to the park - great weather and homework is done!")
@@ -35,11 +35,11 @@ if weather == "Rainy" and not (homework == "Yes"):
     print("Best plan: Stay in, finish homework. then watch your favourite show.")
 elif weather == "Sunny" and homework == "Yes" and not (day in ("Saturday", "Sunday")): 
     print("Best plan: All set for a great school day - you are prepared!")
-elif day in ("Saturday", "Sunday") and weather == "sunny":
+elif day in ("Saturday", "Sunday") and weather == "Sunny":
     print("Best plan: Perfect weekend weather - head outside and have fun!")
 else:
-    print("Best plan: Take it one step at at time.")
+    print("Best plan: Take it one step at a time.")
 
-print("-" * 57)
+print("=" * 68)
 print()
 print("Plan complete! Have a wonderful day!")
