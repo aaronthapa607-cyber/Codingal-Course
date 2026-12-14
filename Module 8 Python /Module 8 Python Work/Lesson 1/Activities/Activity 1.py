@@ -37,6 +37,7 @@ elif choice == 2:
     print()
 
     car_type = int(input("Enter 1 or 2: "))
+    print()
 
     if car_type == 1:
         print("You picked: Sedan.")
