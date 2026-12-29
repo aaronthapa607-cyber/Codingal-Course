@@ -1,6 +1,6 @@
-print ("=" * 38)
+print("=" * 38)
 print("=== Welcome to The Ride Builder! ===")
-print ("=" * 38)
+print("=" * 38)
 print()
 
 print("Step 1: Pick your vehicle!")
@@ -54,7 +54,7 @@ else:
     print("Please enter 1 for Bike for 2 for Car.")
 
 print()
-print ("=" * 38)
+print("=" * 38)
 print("Your custom ride is ready!")
 print("Enjoy the journey!")
-print ("=" * 38)
+print("=" * 38)

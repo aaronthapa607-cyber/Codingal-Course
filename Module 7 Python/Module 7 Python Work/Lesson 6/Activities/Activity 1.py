@@ -1,4 +1,5 @@
 print("=== Smart School Day Planner ===")
+
 print("Answer 3 questions and I will plan your day! \n")
 
 day = input("What day is it? (Monday to Sunday): ").strip().capitalize()

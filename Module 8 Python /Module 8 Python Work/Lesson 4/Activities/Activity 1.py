@@ -64,7 +64,7 @@ for slot in range (1, 7):
     if total > 0:
         print(f"{value}-unit notes dispensed: {total}", end = "")
         for note in range(total):
-            print("=", end = "")
+            print("=", end = " ")
         print()
 
 print(f"\n Customers served: {customers_served}.")
