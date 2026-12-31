@@ -1,4 +1,4 @@
-print("=== Welcome to the Number Guessing Challenge! === ")
+print("=== Welcome to the Number Guessing Challenge! ===")
 print("You will be given 5 attempts to guess a number between 1 and 50 inclusive.")
 
 secret_number = 31
