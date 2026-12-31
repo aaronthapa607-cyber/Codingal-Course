@@ -1,4 +1,4 @@
-print("=== ATM Cash Dispenser === \n")
+print("=== ATM Cash Dispenser ===\n")
 total_100 = total_50 = total_20 = total_10 = total_5 = total_1 = 0
 customers_served = 0
 total_dispensed = 0
@@ -8,10 +8,10 @@ while serving:
     name = input(f"Enter customer name: ")
     amount = int(input(f"Hello {name}! Enter withdrawal amount: "))
     if amount <= 0:
-        print("Invalid amount. Please enter a positive number. \n")
+        print("Invalid amount. Please enter a positive number.\n")
         continue
 
-    print(f"\n Dispensing {amount} units for {name}: ")
+    print(f"\nDispensing {amount} units for {name}: ")
     remaining = amount
     idx = 1
     while idx <= 6:
@@ -42,12 +42,12 @@ while serving:
 
         customers_served += 1
         total_dispensed += amount
-        print(f"Transaction complete, {name}! \n")
+        print(f"Transaction complete, {name}!\n")
         again = input("Next customer? (Yes / No): ").strip().capitalize()
         if again != "Yes":
             serving = False
 
-print("\n === Daily Denomination Report ===")
+print("\n=== Daily Denomination Report ===")
 for slot in range (1, 7):
     if slot == 1:
         value, total = 100, total_100
@@ -62,13 +62,11 @@ for slot in range (1, 7):
     else:
         value, total = 1, total_1
     if total > 0:
-        print(f"{value}-unit notes dispensed: {total}", end = "")
+        print(f"{value}-unit notes dispensed: {total}", end = " ")
         for note in range(total):
             print("=", end = " ")
         print()
 
-print(f"\n Customers served: {customers_served}.")
+print(f"\nCustomers served: {customers_served}.")
 print(f"Total dispensed: {total_dispensed} units.")
 print(f"ATM session closed. Goodbye!")
-
-

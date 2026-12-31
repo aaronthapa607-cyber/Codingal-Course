@@ -1,6 +1,6 @@
 total_chores = 4
 original_count = total_chores
-print(f"You have {original_count} chores to finish today! \n")
+print(f"You have {original_count} chores to finish today!\n")
 
 completed_count = 0
 chore_num = 1
@@ -25,7 +25,7 @@ while chore_num <= total_chores:
     print()
 
 print("=== ALL CHORES COMPLETE! ===")
-print("Great work finishing your entire checklist today! \n")
+print("Great work finishing your entire checklist today!\n")
 
 print("Now let's safety peek at an infinite loop...")
 test_value = 0
