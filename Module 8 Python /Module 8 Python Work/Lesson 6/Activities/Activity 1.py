@@ -1,5 +1,5 @@
 print("=== Welcome to the Number Guessing Challenge!=== ")
-print("You will be given 5 attempts to guess a number between 0 and 50.")
+print("You will be given 5 attempts to guess a number between 1 and 50 inclusive.")
 
 secret_number = 31
 lives = 5
@@ -12,8 +12,8 @@ while lives > 0:
 
     challenge = int(input("Enter your guess: "))
 
-    if challenge < 0 or challenge > 50:
-        print("Invalid guess! Please enter a number between 0 and 50.")
+    if challenge < 1 or challenge > 50:
+        print("Invalid guess! Please enter a number between 1 and 50.")
         continue
 
     if challenge == secret_number:
@@ -32,4 +32,4 @@ while lives > 0:
     lives -= 1
 
 if lives == 0:
-    print(f"\n Game Over! You ran out of lives! The correct number was {secret_number}!")
+    print(f"\nGame Over! You ran out of lives! The correct number was {secret_number}!")
